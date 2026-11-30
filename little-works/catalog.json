@@ -1,5 +1,19 @@
 [
   {
+    "slug": "body-lab",
+    "title": "身体探险局 · BODY LAB",
+    "date": "2026.11.30",
+    "type": "INTERACTIVE SCIENCE",
+    "description": "一本可交互的人体科学绘本。探索心脏、肺部、胃部、大脑和皮肤，启动动态实验，挑战知识问答，收集研究员印章。",
+    "url": "./body-lab/",
+    "cover": "./body-lab/cover.svg",
+    "tags": [
+      "儿童科普",
+      "人体探索",
+      "互动实验"
+    ]
+  },
+  {
     "slug": "windward-letter",
     "title": "风屿来信 · 云海上的冒险",
     "date": "2026.11.16",
@@ -7,7 +21,11 @@
     "description": "带上提灯，走过森林、古老遗迹与风车高地。收集星火，躲开雾灵，点亮三座灯塔，开启回家的风之门。支持键盘与触控，可离线游玩。",
     "url": "./windward-letter/",
     "cover": "./windward-letter/cover.png",
-    "tags": ["3D 冒险", "浮岛探索", "可离线游玩"]
+    "tags": [
+      "3D 冒险",
+      "浮岛探索",
+      "可离线游玩"
+    ]
   },
   {
     "slug": "b612-little-prince-v4",
